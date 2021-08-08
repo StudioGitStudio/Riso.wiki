@@ -14,10 +14,18 @@ Dandenong South Vic 3164
 
 # Stocked Inks
 
-bright red
-black
-medium blue 
-teal
-pink
-yellow 
-purple
+* bright red 
+* black
+* medium blue 
+* teal
+*##FLUORESCENT PINK
+*###蛍光ピンク
+* * HEX: FF48B0
+* * PANTONE 806 U
+* * RGB
+* * 255, 72, 176
+* * CMYK 0, 72, 31, 0
+* * PART # S-4401 
+* * Z-TYPE S-4287
+* yellow 
+* purple
