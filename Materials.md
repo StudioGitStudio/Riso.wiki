@@ -53,4 +53,7 @@ S-4269
 * **PART** # S-4401 
 * **Z-TYPE** S-4287
 * yellow 
-* purple
+## PURPLE - パープル
+**HEX** 765BA7 **PANTONE** 2685 U 
+**RGB** 118, 91, 167 **CMYK** 61, 73, 0, 0
+**PART #** S-4396 **Z-TYPE** S-4267
