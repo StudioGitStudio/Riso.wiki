@@ -22,7 +22,7 @@ Dandenong South Vic 3164
 ## Medium Blue - ミディアムブルー
 * **HEX** 3255A4 **PANTONE** 286 U **RGB** 50, 85, 164 **CMYK** 87, 59, 0, 0
 * **PART #** S-4394 **Z-TYPE** S-4261
-## YELLOW - イエロー
+## Yello - イエロー
 * **HEX** FFE800 **PANTONE** YELLOW U **RGB** 255, 232, 0 **CMYK** 0, 9, 100, 0
 * **PART #** S-4391 **Z-TYPE** S-4279
 ## teal - ティールグリーソ
