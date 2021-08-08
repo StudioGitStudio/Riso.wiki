@@ -14,8 +14,7 @@ Dandenong South Vic 3164
 
 # Stocked Inks
 
-## BRIGHT RED
-### ブライトレッド
+## BRIGHT RED - ブライトレッド
 * **HEX** F15060
 * **PANTONE** 185 U
 * **RGB**241, 80, 96
@@ -23,16 +22,35 @@ Dandenong South Vic 3164
 * **PART #** ****S-4392
 * **Z-TYPE** S-4263 
 * black
-* medium blue 
-* teal
-## FLUORESCENT PINK
-### 蛍光ピンク
-* * HEX: FF48B0
-* * PANTONE 806 U
-* * RGB
-* * 255, 72, 176
-* * CMYK 0, 72, 31, 0
-* * PART # S-4401 
-* * Z-TYPE S-4287
+## MEDIUM BLUE - ミディアムブルー
+**HEX** 3255A4
+**PANTONE **286 U
+**RGB** 50, 85, 164
+**CMYK** 87, 59, 0, 0
+**PART #** S-4394
+**Z-TYPE** S-4261
+
+TEAL
+JAPANESE NAME:
+ティールグリーソ
+HEX
+00838A
+PANTONE
+321 U
+RGB
+0, 131, 138
+CMYK
+100, 1, 40, 7
+PART #
+S-4398
+Z-TYPE
+S-4269
+## FLUORESCENT PINK -蛍光ピンク
+* **HEX:** FF48B0
+* **PANTONE** 806 U
+* **RGB** 255, 72, 176
+* **CMYK** 0, 72, 31, 0
+* **PART** # S-4401 
+* **Z-TYPE** S-4287
 * yellow 
 * purple
