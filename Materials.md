@@ -1,4 +1,4 @@
-# Paper Suppliers 
+# Stocked Paper 
 
 ## 143860 ENVIROCARE 100% RECYCLED L/G 650 X 910 80GSM WRAPPED
 ### Instructions
@@ -12,4 +12,12 @@ orders@pedigreepaper.com.au
 PO Box 4060
 Dandenong South Vic 3164
 
-# Ink Suppliers 
+# Stocked Inks
+
+bright red
+black
+medium blue 
+teal
+pink
+yellow 
+purple
