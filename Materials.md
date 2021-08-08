@@ -18,8 +18,8 @@ Dandenong South Vic 3164
 * black
 * medium blue 
 * teal
-##FLUORESCENT PINK
-###蛍光ピンク
+## FLUORESCENT PINK
+### 蛍光ピンク
 * * HEX: FF48B0
 * * PANTONE 806 U
 * * RGB
