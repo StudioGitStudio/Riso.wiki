@@ -46,14 +46,9 @@ S-4398
 Z-TYPE
 S-4269
 ## FLUORESCENT PINK -蛍光ピンク
-* **HEX:** FF48B0
-* **PANTONE** 806 U
-* **RGB** 255, 72, 176
-* **CMYK** 0, 72, 31, 0
-* **PART** # S-4401 
-* **Z-TYPE** S-4287
+* **HEX:** FF48B0 **PANTONE** 806 U **RGB** 255, 72, 176 **CMYK** 0, 72, 31, 0
+* **PART** # S-4401 **Z-TYPE** S-4287
 * yellow 
 ## PURPLE - パープル
-* **HEX** 765BA7 **PANTONE** 2685 U 
-* **RGB** 118, 91, 167 **CMYK** 61, 73, 0, 0
+* **HEX** 765BA7 **PANTONE** 2685 U **RGB** 118, 91, 167 **CMYK** 61, 73, 0, 0
 * **PART #** S-4396 **Z-TYPE** S-4267
