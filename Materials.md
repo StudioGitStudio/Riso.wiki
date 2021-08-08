@@ -29,26 +29,16 @@ Dandenong South Vic 3164
 **CMYK** 87, 59, 0, 0
 **PART #** S-4394
 **Z-TYPE** S-4261
-
-TEAL
-JAPANESE NAME:
-ティールグリーソ
-HEX
-00838A
-PANTONE
-321 U
-RGB
-0, 131, 138
-CMYK
-100, 1, 40, 7
-PART #
-S-4398
-Z-TYPE
-S-4269
+## TEAL - ティールグリーソ
+* **HEX** 00838A **PANTONE** 321 U **RGB** 0, 131, 138 **CMYK** 100, 1, 40, 7 
+* **PART #** S-4398 **Z-TYPE** S-4269
 ## FLUORESCENT PINK -蛍光ピンク
 * **HEX:** FF48B0 **PANTONE** 806 U **RGB** 255, 72, 176 **CMYK** 0, 72, 31, 0
 * **PART** # S-4401 **Z-TYPE** S-4287
-* yellow 
+## YELLOW - イエロー
+* **HEX** FFE800 **PANTONE** YELLOW U **RGB** 255, 232, 0 **CMYK** 0, 9, 100, 0
+* **PART #** S-4391
+* **Z-TYPE** S-4279
 ## PURPLE - パープル
 * **HEX** 765BA7 **PANTONE** 2685 U **RGB** 118, 91, 167 **CMYK** 61, 73, 0, 0
 * **PART #** S-4396 **Z-TYPE** S-4267
