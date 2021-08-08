@@ -14,7 +14,7 @@ Dandenong South Vic 3164
 
 # Stocked Inks
 ## Black - ブラック
-**HEX** 000000 **PANTONE** BLACK U **RGB** 0, 0, 0 **CMYK** 0, 0, 0, 100
+* **HEX** 000000 **PANTONE** BLACK U **RGB** 0, 0, 0 **CMYK** 0, 0, 0, 100
 * _Laser printing advised for full text pages_
 ## Bright Red - ブライトレッド
 * **HEX** F15060 **PANTONE** 185 U **RGB**241, 80, 96 **CMYK** 0, 67, 60, 5 
