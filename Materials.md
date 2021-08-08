@@ -15,16 +15,16 @@ Dandenong South Vic 3164
 # Stocked Inks
 
 ## BRIGHT RED - ブライトレッド
-* **HEX** F15060
-* **PANTONE** 185 U
-* **RGB**241, 80, 96
-* **CMYK** 0, 67, 60, 5
-* **PART #** ****S-4392
-* **Z-TYPE** S-4263 
+**HEX** F15060
+**PANTONE** 185 U
+**RGB**241, 80, 96
+**CMYK** 0, 67, 60, 5
+**PART #** ****S-4392
+**Z-TYPE** S-4263 
 * black
 ## MEDIUM BLUE - ミディアムブルー
 **HEX** 3255A4
-**PANTONE **286 U
+**PANTONE** 286 U
 **RGB** 50, 85, 164
 **CMYK** 87, 59, 0, 0
 **PART #** S-4394
