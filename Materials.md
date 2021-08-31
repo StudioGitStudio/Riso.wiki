@@ -28,7 +28,7 @@ Dandenong South Vic 3164
 ## teal - ティールグリーソ
 * **HEX** 00838A **PANTONE** 321 U **RGB** 0, 131, 138 **CMYK** 100, 1, 40, 7 
 * **PART #** S-4398 **Z-TYPE** S-4269
-## Fluprecant pink -蛍光ピンク
+## Fluorescent pink -蛍光ピンク
 * **HEX:** FF48B0 **PANTONE** 806 U **RGB** 255, 72, 176 **CMYK** 0, 72, 31, 0
 * **PART** # S-4401 **Z-TYPE** S-4287
 ## Purple - パープル
